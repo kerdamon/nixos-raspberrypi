@@ -267,12 +267,10 @@
             {
 
               users.users.nixos.openssh.authorizedKeys.keys = [
-                # YOUR SSH PUB KEY HERE #
-
+                "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIDUz/Sb3ercosm+ErCeWYMEvzIS0Xt+zYne4mB86vgNW kwalas@kmac5"
               ];
               users.users.root.openssh.authorizedKeys.keys = [
-                # YOUR SSH PUB KEY HERE #
-
+                "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIDUz/Sb3ercosm+ErCeWYMEvzIS0Xt+zYne4mB86vgNW kwalas@kmac5"
               ];
 
               environment.systemPackages = with pkgs; [
